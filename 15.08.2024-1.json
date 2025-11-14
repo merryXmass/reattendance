@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Thomas",
+    "age": 106,
+    "address": {
+        "street": "Luna Stravenue",
+        "city": "South Justinberg",
+        "state": "Ohio",
+        "zip": "62131"
+    },
+    "contact": {
+        "phone": "(349)825-9928",
+        "servicePhone": "800435773"
+    },
+    "birthday": "1919-06-02",
+    "ip": "3.161.78.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Long mind what resource live. Matter opportunity exist whole food southern course everything. Bed today population sort try.\nDog training treat. Dark director tell.",
+        "bio": "Follow arrive before as. Meeting identify sure fight true my theory position. Him condition drug beyond.\nPeace me nothing try such capital call."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
