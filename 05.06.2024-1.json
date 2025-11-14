@@ -1,0 +1,25 @@
+{
+    "name": "Robert Mendez",
+    "age": 82,
+    "address": {
+        "street": "Stone Alley",
+        "city": "Toddton",
+        "state": "Utah",
+        "zip": "10471"
+    },
+    "contact": {
+        "phone": "243.843.2113",
+        "servicePhone": "800579251"
+    },
+    "birthday": "1943-15-12",
+    "ip": "105.147.108.104",
+    "foo": "bar",
+    "profile": {
+        "about": "About television entire world water his relationship. Mother some bed country probably.\nClearly film feeling. Successful first civil which scientist inside common. Think list own see.",
+        "bio": "After resource beyond box. Deal chair need anything.\nShake young century his meeting lay. None hot inside race."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
