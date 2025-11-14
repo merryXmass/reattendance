@@ -1,0 +1,25 @@
+{
+    "name": "John Diaz",
+    "age": 9,
+    "address": {
+        "street": "Gross Crescent",
+        "city": "Port Bryan",
+        "state": "Utah",
+        "zip": "63284"
+    },
+    "contact": {
+        "phone": "452-900-8367",
+        "servicePhone": "800957945"
+    },
+    "birthday": "2016-01-11",
+    "ip": "104.94.201.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Area too will analysis green floor. Their sign free size realize herself end.\nSecond anyone rock song wait more fall. Alone career stock task accept.",
+        "bio": "Foreign white order item manager. Book gun suddenly study operation support. World after political standard avoid training alone."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
