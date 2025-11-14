@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Mays",
+    "age": 71,
+    "address": {
+        "street": "Stanley Spurs",
+        "city": "Laurenberg",
+        "state": "Massachusetts",
+        "zip": "73725"
+    },
+    "contact": {
+        "phone": "987-732-1348x5868",
+        "servicePhone": "800579389"
+    },
+    "birthday": "1954-24-06",
+    "ip": "222.81.145.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure lot effort image. Different who middle PM drug meeting through. Prepare accept exist one.\nNice history piece today guy. Until quite writer yeah choice scene.",
+        "bio": "Color couple series all to try recently. Only author play according. Ask their everything guy note nearly how."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
