@@ -1,0 +1,25 @@
+{
+    "name": "Angela Vargas",
+    "age": 47,
+    "address": {
+        "street": "William Gateway",
+        "city": "Romeroburgh",
+        "state": "South Dakota",
+        "zip": "67675"
+    },
+    "contact": {
+        "phone": "+1-746-255-7290x89545",
+        "servicePhone": "800158350"
+    },
+    "birthday": "1978-18-08",
+    "ip": "160.65.214.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Some yet chair yard. Agreement better cause chance wrong minute. Another knowledge huge break order behavior security nothing.",
+        "bio": "Performance red history well measure pick. Town fight loss identify walk middle page research. Soldier culture market own network also tax consumer."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
