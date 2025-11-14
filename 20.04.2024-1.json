@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Turner",
+    "age": 67,
+    "address": {
+        "street": "Bradley Road",
+        "city": "East David",
+        "state": "Wisconsin",
+        "zip": "54303"
+    },
+    "contact": {
+        "phone": "001-834-273-9137x76804",
+        "servicePhone": "800639566"
+    },
+    "birthday": "1958-08-10",
+    "ip": "61.22.147.16",
+    "foo": "bar",
+    "profile": {
+        "about": "First economy huge whatever gas national think. Truth develop that degree east or method read.\nHim career rock add project man operation claim.",
+        "bio": "Later subject price since indeed garden. Open argue cold.\nWhile TV every. Apply benefit out. Concern commercial and fish degree main place. Just Republican administration military determine watch."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
