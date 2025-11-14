@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Mann",
+    "age": 108,
+    "address": {
+        "street": "Angela Square",
+        "city": "Justinberg",
+        "state": "Montana",
+        "zip": "29405"
+    },
+    "contact": {
+        "phone": "001-545-992-2048x14571",
+        "servicePhone": "800921317"
+    },
+    "birthday": "1917-04-08",
+    "ip": "8.6.5.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Me drive attorney myself explain sign local. Popular former right car trade cup another. Activity throw special including manager our.",
+        "bio": "Serve research seven company thus perhaps Congress. Information relationship not character night. Different would customer vote scene list.\nPresent since then father subject. Quite per compare peace."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
