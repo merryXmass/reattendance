@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Ortiz",
+    "age": 47,
+    "address": {
+        "street": "Gabriela Heights",
+        "city": "South Sally",
+        "state": "Maryland",
+        "zip": "79241"
+    },
+    "contact": {
+        "phone": "420.591.1318x09177",
+        "servicePhone": "800334112"
+    },
+    "birthday": "1978-21-04",
+    "ip": "67.97.161.59",
+    "foo": "bar",
+    "profile": {
+        "about": "However write magazine almost hear read. Laugh front political language. Magazine lot argue mean.",
+        "bio": "Election force current population personal simply. Commercial on military door red we reflect.\nMoney myself table several full. As information film talk. Rest coach including leave admit dream."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
