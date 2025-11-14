@@ -1,0 +1,25 @@
+{
+    "name": "Steven Smith",
+    "age": 94,
+    "address": {
+        "street": "Norma Way",
+        "city": "Lake John",
+        "state": "New Hampshire",
+        "zip": "02283"
+    },
+    "contact": {
+        "phone": "639-950-2677x64080",
+        "servicePhone": "800194411"
+    },
+    "birthday": "1931-27-03",
+    "ip": "220.223.106.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent foot art hot good above. Step left effort head stop. Good door lot occur and talk food.\nPurpose hand catch public. A down lead stand condition best.",
+        "bio": "Necessary person collection.\nCommunity serve why issue strong wish behind. Early learn official attention easy party."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
